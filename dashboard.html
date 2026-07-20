@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-users"></i>
+
+            <h2>StaffMS</h2>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="fa-solid fa-user-group"></i>
+                Staff
+            </li>
+
+            <li>
+                <i class="fa-solid fa-calendar-check"></i>
+                Attendance
+            </li>
+
+            <li>
+                <i class="fa-solid fa-money-bill-wave"></i>
+                Payroll
+            </li>
+
+            <li>
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+            <li id="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Top Bar -->
+
+        <header class="topbar">
+
+            <h1>Dashboard</h1>
+
+            <div class="right">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <div class="profile">
+
+                    <img src="https://i.pravatar.cc/100" alt="">
+
+                    <span>Admin</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Widgets -->
+
+        <section class="widgets">
+
+            <div class="card">
+                <h3>Total Staff</h3>
+                <h1>128</h1>
+            </div>
+
+            <div class="card">
+                <h3>Present</h3>
+                <h1>116</h1>
+            </div>
+
+            <div class="card">
+                <h3>Absent</h3>
+                <h1>12</h1>
+            </div>
+
+            <div class="card">
+                <h3>Departments</h3>
+                <h1>8</h1>
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+
+        <section class="content">
+
+            <div class="chart-card">
+
+                <h2>Attendance Overview</h2>
+
+                <canvas id="attendanceChart"></canvas>
+
+            </div>
+
+            <div class="profile-card">
+
+                <img src="https://i.pravatar.cc/150" alt="">
+
+                <h2>Administrator</h2>
+
+                <p>ID : ADM001</p>
+
+                <p>Email : admin@staffms.com</p>
+
+                <p>Role : System Admin</p>
+
+            </div>
+
+        </section>
+
+        <!-- Activity -->
+
+        <section class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <ul>
+
+                <li>✔ John joined HR Department</li>
+
+                <li>✔ Payroll Generated</li>
+
+                <li>✔ Meeting Scheduled</li>
+
+                <li>✔ Attendance Updated</li>
+
+                <li>✔ Leave Request Approved</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

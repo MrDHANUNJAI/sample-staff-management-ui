@@ -1,0 +1,209 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#0f172a,#1d4ed8,#06b6d4);
+
+}
+
+.circle{
+
+    position:absolute;
+    border-radius:50%;
+    filter:blur(40px);
+
+}
+
+.one{
+
+    width:250px;
+    height:250px;
+
+    background:#7c3aed;
+
+    top:-70px;
+    left:-70px;
+
+}
+
+.two{
+
+    width:280px;
+    height:280px;
+
+    background:#22d3ee;
+
+    right:-90px;
+    bottom:-90px;
+
+}
+
+.login-card{
+
+    width:380px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+}
+
+.logo{
+
+    width:80px;
+    height:80px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:35px;
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.login-card h1{
+
+    color:white;
+    font-size:28px;
+
+}
+
+.login-card p{
+
+    color:#ddd;
+    margin-top:8px;
+    margin-bottom:30px;
+
+}
+
+.input-box{
+
+    width:100%;
+
+    height:55px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 18px;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.1);
+
+}
+
+.input-box i{
+
+    color:white;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    padding:0 15px;
+
+    font-size:15px;
+
+}
+
+.input-box input::placeholder{
+
+    color:#ddd;
+
+}
+
+.togglePassword{
+
+    cursor:pointer;
+
+}
+
+button{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+#error{
+
+    display:block;
+
+    margin-top:18px;
+
+    color:#ffb4b4;
+
+    font-size:14px;
+
+}
